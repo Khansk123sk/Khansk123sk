@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porter - Book a Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Porter</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="booking-section">
+            <h2>Book Your Delivery</h2>
+            <p>Reliable and fast delivery, right at your fingertips.</p>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="pickup-location">Pickup Location</label>
+                    <input type="text" id="pickup-location" name="pickup-location" placeholder="Enter pickup address" required>
+                </div>
+                <div class="form-group">
+                    <label for="drop-location">Drop-off Location</label>
+                    <input type="text" id="drop-location" name="drop-location" placeholder="Enter drop-off address" required>
+                </div>
+
+                <div class="form-group">
+                    <h3>Select Vehicle Type</h3>
+                    <div class="vehicle-options">
+                        <div class="vehicle-option">
+                            <input type="radio" id="two-wheeler" name="vehicle" value="2-wheeler" checked>
+                            <label for="two-wheeler">2-Wheeler</label>
+                            <span>Fast &amp; budget-friendly</span>
+                        </div>
+                        <div class="vehicle-option">
+                            <input type="radio" id="tata-ace" name="vehicle" value="tata-ace">
+                            <label for="tata-ace">Tata Ace</label>
+                            <span>For small loads</span>
+                        </div>
+                        <div class="vehicle-option">
+                            <input type="radio" id="pickup-8ft" name="vehicle" value="pickup-8ft">
+                            <label for="pickup-8ft">Pickup 8ft</label>
+                            <span>For medium loads</span>
+                        </div>
+                         <div class="vehicle-option">
+                            <input type="radio" id="tata-407" name="vehicle" value="tata-407">
+                            <label for="tata-407">Tata 407</label>
+                            <span>For large loads</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="cta-button">Get Price & Book</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Porter. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
